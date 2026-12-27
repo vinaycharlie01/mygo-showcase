@@ -1486,3 +1486,14 @@
   author: scriptk1d
   mode: native
   image: images/myterm.png
+
+- name: Xdraw
+  description: >-
+    An open-source whiteboard with a hand-drawn style for system designs,
+    flowcharts and sketches. It has an infinite canvas, sticky notes, dark mode,
+    and SVG and PNG export, opens Excalidraw files, and comes with an MCP server
+    that lets AI apps draw.
+  url: https://github.com/vinaycharlie01/xdraw-go
+  author: vinaycharlie01
+  mode: native
+  image: images/xdraw.jpg
